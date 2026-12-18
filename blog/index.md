@@ -23,3 +23,14 @@ A comprehensive technical post-mortem on resurrecting a locked-down legacy ADSL 
 - **[阅读中文版 (第1部分)](openwrt-dsl2500u-part1-zh.html)**
 
 ---
+
+### 2. Porting Ubuntu Touch 24.04 to LG Nexus 5 on Mainline Linux 6.16
+*Published: December 2026 | Tags: `ARM32`, `MSM8974`, `Ubuntu Touch`, `Mainline Linux`, `IOMMU`, `Freedreno`, `Mir`*
+
+An end-to-end engineering log of bringing up Ubuntu Touch 24.04 on the LG Nexus 5 (`hammerhead`) using a mainline Linux 6.16.12 kernel: implementing hardware IOMMU (`gpu_iommu`, `mdp_iommu`) for nested Mir compositing, resolving black screens and Wi-Fi freezes, and porting Venus video codec, Broadcom Bluetooth, and Qualcomm `remoteproc` modem subsystems.
+
+- **[Read in English](ubuntu-touch-nexus5-mainline-en.html)**
+- **[Читать на русском](ubuntu-touch-nexus5-mainline-ru.html)**
+- **[阅读中文版](ubuntu-touch-nexus5-mainline-zh.html)**
+
+---
